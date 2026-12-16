@@ -63,3 +63,9 @@ hydra run --model perplexity/hydra-1-flash --peers 4 --allow-shell \
 | `--no-search` | Disable web search |
 
 [Chat Commands](docs/GUIDE.md#interactive-chat) · [Other Providers](docs/GUIDE.md#other-ways-to-run-hydra) · [Full Guide](docs/GUIDE.md)
+
+## License
+
+Hydra is licensed under the [Apache License, Version 2.0](LICENSE).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to report issues or open a pull request.
