@@ -282,7 +282,7 @@ cd hydra
 docker build -t hydra:local .
 ```
 
-Set `PERPLEXITY_API_KEY` on the host as in the [quickstart](../README.md#run).
+Set `PERPLEXITY_API_KEY` on the host as in the [quickstart](../README.md#run-cli).
 Run these examples from the repository root. Start chat with `--interactive`
 or give the launcher a single task as an argument or via stdin:
 

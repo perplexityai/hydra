@@ -1,36 +1,52 @@
+<div align="left">
+  <a href="https://www.perplexity.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/perplexity-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/perplexity-logo-light.png">
+      <img src="assets/perplexity-logo-light.png" width="200" alt="Perplexity">
+    </picture>
+  </a>
+</div>
+
 # Hydra
 
-[Full guide](docs/GUIDE.md)
+[Full Guide](docs/GUIDE.md) · [Hugging Face](https://huggingface.co/perplexity-ai/hydra-1-flash) · [Technical Report](https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf)
 
-Hydra is a research CLI for one agent or a team of peers. Peers exchange messages and share files.
+Hydra is a research system for one agent or a team of peers. Peers can exchange messages and share files.
 
 https://github.com/user-attachments/assets/5bcfe8bf-7e1e-43e1-9dbb-daf77a07b5dd
 
 ## Install
 
-On Linux, use Rust 1.95, a C compiler, CMake and Bash.
+Requires [Rust](https://rustup.rs/) (1.95+) on macOS or Linux.
 
 ```sh
 cargo install --locked --git https://github.com/perplexityai/hydra.git hydra-harness
 ```
 
-## Run
+## Run CLI
 
-One [Perplexity API key](https://docs.perplexity.ai/docs/getting-started/quickstart) enables inference and web search. API calls may incur charges.
+Generate a [Perplexity API key](https://docs.perplexity.ai/docs/getting-started/quickstart) to enable inference and web search. Note: API calls may incur charges.
 
 ```sh
 export PERPLEXITY_API_KEY=...
 ```
 
-> `--allow-shell` lets agents run commands with your permissions. Use a disposable environment or the [Docker sandbox](docs/GUIDE.md#docker-sandbox).
+We recommend running in a [Docker sandbox](docs/GUIDE.md#docker-sandbox) or similar disposable environment.
+
+The `--allow-shell` flag below lets agents run commands with your permissions.
+
+### Interactive
+Start the Hydra CLI in interactive mode to chat.
 
 ```sh
-# Interactive chat · split view
 hydra chat --model perplexity/hydra-1-flash --peers 4 --allow-shell
 ```
 
+### Command
+Or, use `run` directly for a single command.
+
 ```sh
-# Single task
 hydra run --model perplexity/hydra-1-flash --peers 4 --allow-shell \
   "Compare the Voyager 1, Voyager 2 and New Horizons launches. Assign one mission per worker and verify the dates with NASA."
 ```
@@ -46,4 +62,4 @@ hydra run --model perplexity/hydra-1-flash --peers 4 --allow-shell \
 | `--max-tokens` | Tokens per response |
 | `--no-search` | Disable web search |
 
-[Chat commands](docs/GUIDE.md#interactive-chat) · [Other providers](docs/GUIDE.md#other-ways-to-run-hydra) · [Full guide](docs/GUIDE.md)
+[Chat Commands](docs/GUIDE.md#interactive-chat) · [Other Providers](docs/GUIDE.md#other-ways-to-run-hydra) · [Full Guide](docs/GUIDE.md)
