@@ -1,0 +1,9 @@
+/target
+.env
+.env.*
+!.env.example
+.hydra/
+workspace/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use Hydra in your research, please cite the software and record the commit you used."
+title: "Hydra: a multi-agent research harness"
+type: software
+authors:
+  - name: "Perplexity AI"
+repository-code: "https://github.com/perplexityai/hydra"
+license: Apache-2.0

@@ -1,0 +1,38 @@
+[workspace]
+members = ["crates/code-mode"]
+resolver = "3"
+
+[package]
+name = "hydra-harness"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Multi-agent research with JavaScript Code Mode and a shared workspace"
+repository = "https://github.com/perplexityai/hydra"
+publish = false
+
+[[bin]]
+name = "hydra"
+path = "src/main.rs"
+
+[dependencies]
+hydra-code-mode-daemon = { path = "crates/code-mode" }
+anyhow = "1"
+clap = { version = "4", features = ["derive", "env"] }
+fastrand = "2"
+httpdate = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+libc = "0.2"
+reqwest = { version = "0.13", default-features = false, features = ["json", "rustls"] }
+rustyline = { version = "19", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "io-util", "sync", "signal", "time", "net", "fs"] }
+uuid = { version = "1", features = ["v4"] }
+unicode-segmentation = "1"
+unicode-width = "0.2"
+
+[dev-dependencies]
+axum = "0.8"

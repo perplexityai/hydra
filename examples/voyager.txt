@@ -1,0 +1,7 @@
+Which Voyager spacecraft launched first, and how many calendar days apart were the launches? Give both dates and cite each spacecraft's NASA Science mission page. Compare calendar dates, not elapsed hours.
+
+Peer 0: Send peer 1 the Voyager 2 assignment and ask it to finish with its findings. Research Voyager 1 yourself. Wait for the other result, read v2.txt, and calculate the difference in JavaScript.
+
+Peer 1: Wait for the assignment, then research Voyager 2. Save the launch date and source URL to v2.txt in the shared workspace and return your findings to the coordinator.
+
+Each peer should search science.nasa.gov and fetch the individual mission page for its spacecraft. Use one search and one fetch each if possible.

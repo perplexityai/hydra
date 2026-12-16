@@ -1,0 +1,1 @@
+Compute the sum of the squares of the first five positive integers. Use JavaScript to check the calculation and give the result in a sentence.
