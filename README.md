@@ -4,7 +4,7 @@
 
 Hydra is a research CLI for one agent or a team of peers. Peers exchange messages and share files.
 
-https://github.com/user-attachments/assets/f9b7959f-4794-436a-b01d-63ad00b1ee40
+https://github.com/user-attachments/assets/5bcfe8bf-7e1e-43e1-9dbb-daf77a07b5dd
 
 ## Install
 
