@@ -10,7 +10,7 @@
 
 # Hydra
 
-[Full Guide](docs/GUIDE.md) · [Hugging Face](https://huggingface.co/perplexity-ai/hydra-1-flash) · [Technical Report](https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf)
+[Full Guide](docs/GUIDE.md) · [Hugging Face](https://huggingface.co/perplexity-ai/hydra-1-flash) · [Technical Report](https://arxiv.org/abs/2612.35149)
 
 Hydra is a research system for one agent or a team of peers. Peers can exchange messages and share files.
 
