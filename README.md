@@ -10,7 +10,7 @@
 
 # Hydra
 
-[Full Guide](docs/GUIDE.md) · [Hugging Face](https://huggingface.co/perplexity-ai/hydra-1-flash) · [Technical Report](https://arxiv.org/abs/2612.35149)
+[Full Guide](docs/GUIDE.md) · [Hugging Face](https://huggingface.co/perplexity-ai/hydra-1-flash) · [Full Paper](https://arxiv.org/abs/2612.35149)
 
 Hydra is a research system for one agent or a team of peers. Peers can exchange messages and share files.
 
@@ -63,6 +63,17 @@ hydra run --model perplexity/hydra-1-flash --peers 4 --allow-shell \
 | `--no-search` | Disable web search |
 
 [Chat Commands](docs/GUIDE.md#interactive-chat) · [Other Providers](docs/GUIDE.md#other-ways-to-run-hydra) · [Full Guide](docs/GUIDE.md)
+
+## Citation
+
+```bibtex
+@article{gudibande2026hydra,
+  title={Hydra: Scaling Multi-Agent Reinforcement Learning for Research},
+  author={Gudibande, Arnav and Gaiduk, Maksim and Tang, Jiayu and Tenenholtz, Mark and Dalal, Arnav and Zhang, Gavin and Franklin, Danny and Fryzel, Paul and Yarats, Denis and Wilson, Andrew Gordon},
+  journal={arXiv preprint arXiv:2612.35149},
+  year={2026}
+}
+```
 
 ## License
 
